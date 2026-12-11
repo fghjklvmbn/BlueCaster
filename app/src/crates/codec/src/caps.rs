@@ -231,7 +231,7 @@ const SBC_ALLOC_LOUDNESS: u8 = 0x01;
 /// so a sink taking up to 39 (Moto buds+, issue #86) streams XQ at 39.
 pub const SBC_XQ_MIN_MAX_BITPOOL: u8 = 29;
 /// The local SBC SEP's largest bitpool
-const SBC_MAX_BITPOOL: u8 = 53;
+const SBC_MAX_BITPOOL: u8 = 200;
 
 /// A remote SEP's SBC capabilities (the bitmaps of BTstack's
 /// A2DP_SUBEVENT_SIGNALING_MEDIA_CODEC_SBC_CAPABILITY)
